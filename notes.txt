@@ -1,0 +1,6 @@
+1) 1773DL part - 3pdfs(1 to 8 pages) - all good
+2) 1290-0050 - 1 pdf (1 page) - extracted, but not all information
+3) 1018614 - 1 pdf (1 page) - all good 
+4) 1372751 - 1 pdf(108 pages) - skipped 2 pages as there was a very large amount of informaiton
+5) 1372751 - 1 pdf( 7 pages) - all good
+6) 

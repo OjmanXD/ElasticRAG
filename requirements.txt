@@ -1,0 +1,24 @@
+# Core Libraries
+openai
+pandas
+python-dotenv
+tqdm
+pytesseract
+Pillow
+
+# LangChain and Vector Store
+langchain-core
+langchain-openai
+langchain-elasticsearch
+elasticsearch
+
+fastapi
+uvicorn[standard] # Includes standard dependencies like websockets and http-tools
+aiohttp # For async HTTP requests
+pydantic
+tabulate
+
+tiktoken
+
+PyMuPDF
+requests
